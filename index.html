@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍽️ Food World</h1>
+    <p>Click on a dish to view the step-by-step recipe</p>
+  </header>
+
+  <section class="gallery">
+    <div class="dish" onclick="openRecipe('spaghetti')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Spaghetti_Bolognese_%28cropped%29.jpg" alt="Spaghetti">
+      <h3>Spaghetti Bolognese</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('pancakes')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Stack_of_pancakes.jpg" alt="Pancakes">
+      <h3>Fluffy Pancakes</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('paneer')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Paneer_Butter_Masala.jpg" alt="Paneer">
+      <h3>Paneer Butter Masala</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('burger')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Homemade_hamburger.jpg" alt="Burger">
+      <h3>Cheese Burger</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('pizza')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg" alt="Pizza">
+      <h3>Supreme Pizza</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('biryani')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Hyderabadi_Chicken_Biryani.jpg" alt="Biryani">
+      <h3>Chicken Biryani</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('salad')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Greek_salad.jpg" alt="Salad">
+      <h3>Greek Salad</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('noodles')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Chow_mein_1_by_yuen.jpg" alt="Noodles">
+      <h3>Veg Hakka Noodles</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('sandwich')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Club_sandwich.png" alt="Sandwich">
+      <h3>Club Sandwich</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('icecream')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Chocolate_ice_cream_cone_%28cropped%29.jpg" alt="Ice Cream">
+      <h3>Chocolate Ice Cream</h3>
+    </div>
+  </section>
+
+  <!-- Modal for recipes -->
+  <div id="recipeModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="recipeDetails"></div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Food World | All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
